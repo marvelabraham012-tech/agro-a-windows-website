@@ -23,10 +23,54 @@ footer{background:#21151b;color:#f4eaf0;padding:48px 0 22px}.footer-grid{display
 @media(max-width:900px){.navlinks{gap:13px}.navlinks a{font-size:12px}.nav-cta{display:none}.hero-grid{gap:28px}.hero-visual{min-height:320px}.about-grid{gap:30px}.contact-grid{gap:25px}}
 @media(max-width:720px){.container{width:calc(100% - 32px)}.topline .container{justify-content:center;text-align:center}.topline .container span:last-child{display:none}.nav{height:72px}.brand img{width:205px;height:56px}.menu-btn{display:block}.navlinks{display:none;position:absolute;top:72px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:18px 22px 24px;flex-direction:column;align-items:flex-start;gap:17px}.navlinks.open{display:flex}.hero-grid{grid-template-columns:1fr;padding:66px 0}.hero h1{font-size:43px;letter-spacing:-1.5px}.hero-visual{min-height:240px}.trustgrid{grid-template-columns:1fr;gap:12px}.trustitem,.trustitem:first-child{border:0;padding:0}.trustitem span{display:inline}.trustitem b{display:inline;margin-right:7px}section{padding:62px 0}.about-grid,.contact-grid{grid-template-columns:1fr}.product-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.process-grid{grid-template-columns:1fr 1fr}.partner{grid-template-columns:1fr;padding:30px}.footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:1/-1}}
 @media(max-width:480px){.product-gallery{grid-template-rows:115px 115px}.hero h1{font-size:37px}.hero p{font-size:14px}.cards,.process-grid,.field-row{grid-template-columns:1fr}.product-image{height:175px}.footer-grid{grid-template-columns:1fr}.footer-grid>div:first-child{grid-column:auto}.actions .btn{width:100%}.form-card{padding:20px}}
+
+/* Approved homepage visual direction */
+.nav-cta{background:var(--leaf);color:#fff;border-radius:30px;padding:11px 19px}
+.nav-cta:hover{background:var(--leaf2)}
+.visual-hero{padding:0;background:#f6f5ef}
+.visual-banner{min-height:420px;position:relative;overflow:hidden;display:grid;grid-template-columns:1.05fr .95fr;background:#263a20}
+.visual-banner>img{position:absolute;height:100%;object-fit:cover;top:0}
+.banner-palm{left:0;width:42%;object-position:center}
+.banner-pepper{left:39%;width:25%;object-position:center}
+.banner-drums{right:0;width:40%;object-position:center}
+.visual-banner:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#10230bdb 0%,#17250cbb 38%,#28190c55 72%,#1b170b44 100%)}
+.banner-copy{position:relative;z-index:2;align-self:center;margin:55px 0 55px max(28px,calc((100vw - 1160px)/2));max-width:560px;padding:28px 30px;border-left:5px solid #78a83c;color:#fff}
+.banner-kicker{font-size:clamp(22px,3.5vw,40px);font-weight:900;line-height:1.02;color:#fff;display:block;max-width:420px}
+.banner-copy h1{font-size:clamp(29px,4.3vw,52px);line-height:1.04;letter-spacing:-1.5px;margin:9px 0 12px;color:#fff}
+.banner-copy p{font-size:14px;line-height:1.55;color:#f6f2e9;max-width:430px;margin:0}
+.banner-btn{display:inline-flex;margin-top:19px;background:#4d8c2d;color:#fff;padding:11px 20px;border-radius:24px;font-size:12px;font-weight:850}
+.banner-sacks{position:absolute;z-index:2;right:23%;bottom:0;width:18%;height:48%;overflow:hidden;mix-blend-mode:multiply}
+.banner-sacks img{width:100%;height:100%;object-fit:contain;object-position:bottom}
+.visual-caption{display:flex;justify-content:center;gap:34px;flex-wrap:wrap;background:var(--leaf);color:#fff;padding:10px 16px;font-size:11px;font-weight:800;letter-spacing:.04em}
+.quick-products{padding:24px 0 32px;background:#fff}
+.quick-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
+.quick-card{display:flex;flex-direction:column;min-width:0;background:#fff;border:1px solid #e5e5df;box-shadow:0 5px 16px #1b29100d;overflow:hidden;text-align:center}
+.quick-card img{width:100%;height:145px;object-fit:cover;display:block}
+.quick-card strong{background:var(--wine);color:#fff;padding:8px 5px 2px;font-size:13px}
+.quick-card small{background:var(--wine);color:#f2e7e9;padding:0 5px 9px;font-size:10px}
+#about{background:linear-gradient(110deg,#173d20,#4d8a36);color:#fff}
+#about .kicker,#about h2{color:#fff}
+#about .section-head p,#about .muted{color:#e8f0e3}
+#about .about-panel{background:#f8f7ee;border:0;border-left:5px solid #d0a75f}
+@media(max-width:720px){
+ .visual-banner{min-height:470px;display:block}
+ .visual-banner>img{height:100%;width:100%;left:0;right:auto}
+ .banner-palm{width:100%;opacity:.8}
+ .banner-pepper{left:44%;width:56%;opacity:.72}
+ .banner-drums{width:55%;left:45%;opacity:.75}
+ .visual-banner:after{background:linear-gradient(90deg,#10230bdc,#17250ca8 65%,#28190c55)}
+ .banner-copy{margin:0;padding:0 20px;position:absolute;left:16px;right:16px;top:50%;transform:translateY(-50%);border-left:4px solid #8eb84e}
+ .banner-sacks{display:none}
+ .visual-caption{gap:8px 18px;font-size:10px}
+ .quick-grid{grid-template-columns:repeat(2,1fr);gap:10px}
+ .quick-card img{height:125px}
+}
+@media(max-width:420px){.visual-banner{min-height:430px}.banner-copy h1{font-size:34px}.banner-kicker{font-size:26px}}
+
 </style>
 </head>
 <body>
-<div class="topline"><div class="container"><span>NIGERIAN AGRO-COMMODITY SOURCING & B2B SUPPLY</span><span>Akure, Ondo State · Nigeria</span></div></div>
+<div class="topline"><div class="container"><span>✉ procurement@agroawindows.com.ng &nbsp; | &nbsp; Akure, Ondo State, Nigeria</span><span>QUALITY &nbsp; • &nbsp; INTEGRITY &nbsp; • &nbsp; GROWTH</span></div></div>
 <header><div class="container nav">
 <a class="brand" href="#home" aria-label="Agro A.Windows & Co. home"><img src="199874965_1796468719664499.jpg" alt="Agro A.Windows & Co. company logo"></a>
 <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
@@ -34,10 +78,24 @@ footer{background:#21151b;color:#f4eaf0;padding:48px 0 22px}.footer-grid{display
 <a class="nav-cta" href="#contact">Request a Quote ↗</a>
 </div></header>
 <main id="home">
-<section class="hero"><div class="container hero-grid">
-<div><div class="eyebrow">A dependable connection to agricultural supply</div><h1>Agro commodities. Sourced with purpose. Supplied for business.</h1><p>Agro A.Windows & Co. connects commercial buyers with red palm oil and dehydrated pepper supply opportunities through sourcing networks in Ondo and Osun States.</p><div class="actions"><a class="btn btn-primary" href="#contact">Discuss Your Requirements ↗</a><a class="btn btn-outline" href="#products">Explore Our Products</a></div><div class="hero-note">B2B SOURCING · BUYER ENQUIRIES · SUPPLIER PARTNERSHIPS</div></div>
-<div class="hero-visual" style="background:#39241d;display:grid;grid-template-columns:1.2fr .8fr;grid-template-rows:1fr 1fr;gap:5px;padding:5px"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Red%20palm%20oil.jpg?width=1000" alt="Red palm oil" style="width:100%;height:100%;min-height:0;object-fit:cover;grid-row:1/3"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Dried%20chili%20peppers.jpg?width=700" alt="Dried red pepper" style="width:100%;height:100%;min-height:0;object-fit:cover"><div style="background:#fff;color:#481329;padding:16px;display:flex;flex-direction:column;justify-content:center"><strong style="font-size:18px;line-height:1.2">From source to your operation.</strong><span style="font-size:11px;color:#66716a;margin-top:7px">Commodity sourcing for commercial buyers.</span></div></div>
-</div></section>
+<section class="visual-hero">
+  <div class="visual-banner">
+    <img class="banner-palm" src="https://commons.wikimedia.org/wiki/Special:FilePath/Red%20palm%20oil.jpg?width=1200" alt="Red palm oil" fetchpriority="high">
+    <img class="banner-pepper" src="https://commons.wikimedia.org/wiki/Special:FilePath/Dried%20chili%20peppers.jpg?width=900" alt="Dried red pepper">
+    <img class="banner-drums" src="https://p.globalsources.com/IMAGES/PDT/B6106728721/Aceite-de-palma-refinado-a-granel.png" alt="Industrial palm oil drums">
+    <div class="banner-copy"><span class="banner-kicker">Premium agro commodities</span><h1>Reliable supply.<br>Rooted in agriculture.</h1><p>Red palm oil, dehydrated pepper and bulk commodity sourcing for commercial buyers.</p><a class="banner-btn" href="contact.html">Discuss your requirements ↗</a></div>
+    <div class="banner-sacks"><img src="https://shopricorico.com/cdn/shop/files/large-bags-of-dried-chiles-wholesale-bulk-commerci_2048x.webp?v=1767641491" alt="Bulk sacks of dried pepper"></div>
+  </div>
+  <div class="visual-caption"><span>Quality products</span><span>Commercial supply enquiries</span><span>South-West Nigeria sourcing</span></div>
+</section>
+<section class="quick-products" aria-label="Featured product categories">
+  <div class="container quick-grid">
+    <a class="quick-card" href="products.html"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Red%20palm%20oil.jpg?width=700" alt="Red palm oil"><strong>Red Palm Oil</strong><small>Raw commodity</small></a>
+    <a class="quick-card" href="products.html"><img src="https://p.globalsources.com/IMAGES/PDT/B6106728721/Aceite-de-palma-refinado-a-granel.png" alt="Palm oil bulk drums"><strong>Palm Oil Packaging</strong><small>Tanks · Drums · Kegs</small></a>
+    <a class="quick-card" href="products.html"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Dried%20chili%20peppers.jpg?width=700" alt="Dehydrated red pepper"><strong>Dehydrated Pepper</strong><small>Whole dried pepper</small></a>
+    <a class="quick-card" href="products.html"><img src="https://shopricorico.com/cdn/shop/files/large-bags-of-dried-chiles-wholesale-bulk-commerci_2048x.webp?v=1767641491" alt="Bulk sacks"><strong>Bulk Packaging</strong><small>Sacks · Bags · Wholesale</small></a>
+  </div>
+</section>
 <div class="trustbar"><div class="container trustgrid"><div class="trustitem"><b>Commercial focus</b><span>For manufacturers, processors and distributors</span></div><div class="trustitem"><b>South-West sourcing</b><span>Enquiries across Ondo and Osun States</span></div><div class="trustitem"><b>Clear order discussions</b><span>Specifications and terms agreed before confirmation</span></div></div></div>
 <section id="about"><div class="container about-grid"><div class="section-head"><div class="kicker">About the company</div><h2>A supply partner focused on practical business needs.</h2><p>Agro A.Windows & Co. is a Nigerian agro-commodity sourcing and supply business focused on connecting commercial buyers with agricultural products for processing, manufacturing, wholesale and food-service use.</p><p class="muted">Our current product focus is industrial and edible red palm oil, alongside dehydrated pepper. We welcome conversations with buyers and qualified producers seeking structured supply relationships.</p></div><div class="about-panel"><h3>How we work</h3><p>We start by understanding the product, grade, volume, packaging and delivery destination required. Availability, specifications, pricing and logistics are then discussed and confirmed for each order.</p><ul class="checklist"><li>Buyer-focused commodity enquiries</li><li>Product and grade discussions</li><li>Supply coordination based on availability</li><li>Supplier and processing-hub partnerships</li></ul></div></div></section>
 <section class="soft" id="products"><div class="container"><div class="section-head"><div class="kicker">Products & specifications</div><h2>Our core commodity categories.</h2><p>Tell us the grade, quantity, packaging and destination you need. Final product specifications are confirmed directly before an order is accepted.</p></div><div class="product-grid">
